@@ -60,7 +60,7 @@ flowchart LR
     Preprocessing --> Analysis
     Analysis -->|derived CSVs · EDA reports<br/>visualizations · feature importance| LocalStore
     Orchestration -->|structured events and logs| LocalStore
-    Orchestration -. when run through Prefect .->|orchestration metadata| REST
+   chestration -. orchestration metadata (when run through Prefect) .-> REST
 
     classDef local fill:#eaf2ff,stroke:#3769a5,color:#14263d;
     classDef cloud fill:#f0eaff,stroke:#7652a3,color:#24163b;
