@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+plotly
+scipy
+streamlit
+apscheduler>=3.10,<4
+streamlit-autorefresh
+prefect>=3,<4
+requests
