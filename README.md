@@ -69,6 +69,9 @@ flowchart LR
     class REST,Metadata cloud;
     class LocalStore,Source data;
 ```
+## System Architecture
+
+![Enterprise HR Analytics Architecture](./TierArchitecture.png)
 
 ### Architecture and runtime semantics
 
